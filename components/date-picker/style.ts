@@ -4,7 +4,7 @@ import { StyleSheet } from "react-native";
 export const styles = StyleSheet.create({
     touchable: {
         padding: 8,
-        backgroundColor: COLORS.primary[400],
+        backgroundColor: COLORS.details.blue,
         borderRadius: 8
     }
 })

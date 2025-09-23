@@ -96,7 +96,7 @@ export default function SalesHistory() {
                     <AntDesign
                         name="arrowleft"
                         size={28}
-                        color={COLORS.primary[400]}
+                        color={COLORS.details.blue}
                     />
                 </TouchableOpacity>
                 <View style={{ alignItems: "center" }}>

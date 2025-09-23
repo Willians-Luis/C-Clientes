@@ -32,6 +32,6 @@ export const styles = StyleSheet.create({
     button: {
         borderRadius: 8,
         padding: 4,
-        backgroundColor: COLORS.primary[400]
+        backgroundColor: COLORS.details.blue
     },
 }) 

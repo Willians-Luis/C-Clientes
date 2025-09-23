@@ -12,6 +12,7 @@ export const globalStyles = StyleSheet.create({
     header: {
         width: "100%",
         padding: 16,
+        paddingTop: 46,
         flexDirection: "row",
         justifyContent: "space-between",
         alignItems: "center",

@@ -1,5 +1,5 @@
 export type CustomerType = {
-    id: string;
+    id?: string;
     name: string;
-    phone: number;
+    phone?: string;
 }

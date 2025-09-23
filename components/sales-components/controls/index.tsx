@@ -24,12 +24,20 @@ export function Controls({ value, handleValue, handlePlusPress, customerId, cust
                 <MaterialCommunityIcons name="history" size={24} color={COLORS.primary[100]} />
             </TouchableOpacity>
 
-            <TouchableOpacity style={styles.payButton} onPress={handleValue}>
+            <View style={styles.payButtonContainer}>
                 <CustomText
-                    content={`Total:   ${value.toLocaleString('pt-BR', { style: 'currency', currency: 'BRL' })}`} size={18}
+                    content={`Total: ${value.toLocaleString('pt-BR', { style: 'currency', currency: 'BRL' })}`} 
+                    size={16}
                     color={COLORS.primary[100]}
                 />
-            </TouchableOpacity>
+                <TouchableOpacity style={styles.payButton} onPress={handleValue}>
+                    <CustomText
+                        content={`Pagar Total`} 
+                        size={16}
+                        color={COLORS.primary[100]}
+                    />
+                </TouchableOpacity>
+            </View>
 
             <TouchableOpacity style={styles.button} onPress={handlePlusPress}>
                 <Feather name="plus" size={24} color={COLORS.primary[100]} />

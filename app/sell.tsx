@@ -139,7 +139,7 @@ export default function Sell() {
                         <AntDesign
                             name="arrowleft"
                             size={28}
-                            color={COLORS.primary[400]}
+                            color={COLORS.details.blue}
                         />
                     </TouchableOpacity>
                     <CustomText
